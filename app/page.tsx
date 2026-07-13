@@ -478,7 +478,7 @@ export default function Home() {
       <section className="hero">
         <div>
           <span className="hero-kicker">分钟级 · 指数形态演示</span>
-          <h1>V反 / 反V 历史形态回放</h1>
+          <h1>日内V反/反V预警</h1>
           <p>自由切换指数与交易日，查看分钟K线中的左右侧路径、拐点位置和形态强度。</p>
         </div>
         <div className="hero-stat">
@@ -561,7 +561,7 @@ export default function Home() {
         )}
       </section>
 
-      <footer><span>V / INV-V SHAPE DEMO</span><p>历史分钟行情形态展示 · 数据截至 {manifest?.range.max ?? "—"}</p></footer>
+      <footer><span>V / INV-V SHAPE DEMO</span><p>数据截至 {manifest?.range.max ?? "—"}</p></footer>
       {notice ? <div className="toast" role="status">{notice}</div> : null}
     </main>
   );
